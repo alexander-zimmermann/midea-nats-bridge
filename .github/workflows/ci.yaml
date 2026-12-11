@@ -11,6 +11,6 @@ concurrency:
 
 jobs:
   test:
-    uses: alexander-zimmermann/.github/.github/workflows/sidecar-python-ci.yaml@6a652b1edf9eaf864edd54334d8728cb427fbd4b # v1.2.3
+    uses: alexander-zimmermann/.github/.github/workflows/sidecar-python-ci.yaml@8c373f8e7ba235bf8f0a27685888c5c73bcc802a # v1.3.0
     with:
       python-version: "3.15"
