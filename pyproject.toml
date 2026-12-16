@@ -20,7 +20,7 @@ dependencies = [
     "midea-beautiful-air>=0.10.7",
     "nats-bridge-core @ git+https://github.com/alexander-zimmermann/nats-bridge-core@v0.12.0",
     "nats-py[nkeys]>=2.17.0",
-    "prometheus-client>=0.26.0",
+    "prometheus-client>=0.27.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
     "pyyaml>=6.0.5",
